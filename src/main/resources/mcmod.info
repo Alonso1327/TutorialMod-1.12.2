@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "tutorialmod",
+    "name": "Mi Primer Item Mod",
+    "description": "Un mod simple que solo añade un único ítem.",
+    "version": "1.0",
+    "mcversion": "1.12.2",
+    "url": "URL_DE_TU_GITHUB",
+    "updateUrl": "",
+    "authorList": ["Tu_Nombre_De_Usuario"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
